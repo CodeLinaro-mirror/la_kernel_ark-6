@@ -1,6 +1,10 @@
-* Fri Nov 13 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc2.7e1392a42ea2.23]
+* Sat Nov 14 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc2.97d73c825122.24]
 - Reapply "drm/pagemap: Guard HPAGE_PMD_ORDER use with CONFIG_ARCH_ENABLE_THP_MIGRATION" (Oleksii Baranov)
 - sched: move stack_canary to the start of the randomizable region (Scott Weaver)
+Resolves: 
+
+* Sat Nov 14 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc2.97d73c825122.23]
+- Linux v7.4.0-0.rc2.97d73c825122
 Resolves: 
 
 * Fri Nov 13 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc2.7e1392a42ea2.22]
