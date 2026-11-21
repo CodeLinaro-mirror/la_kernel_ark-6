@@ -1,6 +1,11 @@
-* Fri Nov 20 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc3.65e4fd942f72.30]
+* Sat Nov 21 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc3.c44104f3642d.31]
 - Reapply "drm/pagemap: Guard HPAGE_PMD_ORDER use with CONFIG_ARCH_ENABLE_THP_MIGRATION" (Oleksii Baranov)
 - sched: move stack_canary to the start of the randomizable region (Scott Weaver)
+Resolves: 
+
+* Sat Nov 21 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc3.c44104f3642d.30]
+- redhat/configs: enable NVIDIA GB10 (Jiri Benc)
+- Linux v7.4.0-0.rc3.c44104f3642d
 Resolves: 
 
 * Fri Nov 20 2026 Fedora Kernel Team <kernel-team@fedoraproject.org> [7.4.0-0.rc3.65e4fd942f72.29]
